@@ -27,7 +27,9 @@ For this example we will be creating the basic parts of a `User` service.
 
 ## A service consists of:
 - `Container`
+    - Entry Point
     - Houses the Components
+    - View Data
 - `Models`
     - Represents a Row from a Table
 - `Actions`
