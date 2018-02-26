@@ -1,7 +1,7 @@
 # Managing both Server and Local Ngrx State
 ### Prerequisites
-A working knowledge of Angular.2> is nice to have.
-### Directory Strucuture
+- A working knowledge of Angular.2> is nice to have.
+### Directory Structure
 ```
 src/
    app/
@@ -21,6 +21,7 @@ src/
          reducers/
             user.ts
 ```
+You can re order this as you see fit. The Effects directory could be in the store directory for example.
 #### Example:
 For this example we will be creating the basic parts of a `User` service.
 
