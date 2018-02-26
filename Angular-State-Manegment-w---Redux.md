@@ -22,7 +22,7 @@ src/
             user.ts
 ```
 You can re order this as you see fit. The Effects directory could be in the store directory for example.
-#### Example:
+# Example:
 For this example we will be creating the basic parts of a `User` service.
 
 ## A service consists of:
