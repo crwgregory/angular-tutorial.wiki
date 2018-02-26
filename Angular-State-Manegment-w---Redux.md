@@ -38,12 +38,12 @@ For this example we will be creating the basic parts of a `User` service.
     - Changes the local in browser state
 
 ## Goal:
-The goal of this is to manage a user asynchronously with:
-- http requests
+The goal of this is to manage a user asynchronously with well defined data structures that are easy to maintain and manage by leverging:
+- Http requests
     - `Effects`
-- redux state update
+- Local state updates
     - `Reducer`
-- data subscriptions.
+- Data subscriptions (for viewing data)
     - `Containers` & `Components`
 
 ### The `Container`
