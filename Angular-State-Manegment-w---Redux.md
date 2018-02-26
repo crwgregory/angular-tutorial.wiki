@@ -1,6 +1,6 @@
 # Managing both Server and Local Ngrx State
 ### Prerequisites
-- A working knowledge of Angular.2> is nice to have.
+- Knowledge of how to set the store up with [NGRX Store](https://github.com/ngrx/store)
 ### Directory Structure
 ```
 src/
