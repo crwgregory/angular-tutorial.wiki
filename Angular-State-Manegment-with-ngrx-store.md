@@ -147,7 +147,7 @@ export type Actions =
 
 ```
 
-Notice how we don't have any `Local Actions` actions. These are done through external calls to the server.
+Notice how we don't have any `Local Load` actions. These are done through external calls to the server.
 
 ### `Effects`
 Effects make external calls to API endpoints to update/retrieve data from the server then call associated `Local Actions` to update the local store.
