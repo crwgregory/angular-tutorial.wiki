@@ -66,8 +66,7 @@ export interface User {
 ```
 
 ### The `Actions`
-An Action is literally that, an 'Action'. Something that is doing something. In this case it is updating state. That state
-can either be on the Server (through API requests, also called `Effects`) or in the local memory of the browser (Redux Store).
+An Action is kind of like your boss telling you to do something. You are listening and waiting to be told to do something and you know exactly what to do when the time comes. "Hey stupid programmer! Add this user!" (actual quote). Actions tell our `Effects` and `Reducer` to update the state. That state can either be on the Server (through API requests `Effects`) or in the local memory (`Reducer`).
 
 ```
 store/actions/
