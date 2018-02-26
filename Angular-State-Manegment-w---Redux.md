@@ -37,6 +37,15 @@ For this example we will be creating the basic parts of a `User` service.
 - `Reducer`
     - Changes the local in browser state
 
+## Goal:
+The goal of this is to manage a user asynchronously with:
+- http requests
+    - `Effects`
+- redux state update
+    - `Reducer`
+- data subscriptions.
+    - `Containers` & `Components`
+
 ### The `Container`
 The `Container` is the entry point from a url request. For our User example our path will be `/users`, when a user navigates to that path, angular will load the associated container. (Don't forget to build out the route in the routing module).
 #### Creating the `Container`
