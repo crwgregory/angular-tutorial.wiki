@@ -50,7 +50,7 @@ The goal of this is to manage a user asynchronously with well defined data struc
 
 ### The `Container`
 The `Container` is the entry point from a url request. For our User example our path will be `/users`, when a user navigates to that path, angular will load the associated container. (Don't forget to build out the route in the routing module).
-#### Creating the `Container`
+#### Creating the `Container` commands
 `ng g component containers/{service name}`
 ie.
 `ng g component containers/user`
