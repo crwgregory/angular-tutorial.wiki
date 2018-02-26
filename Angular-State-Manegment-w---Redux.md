@@ -152,17 +152,6 @@ Notice how we don't have any `Local Actions` actions. These are done through ext
 ### `Effects`
 Effects make external calls to API endpoints to update/retrieve data from the server then call associated `Local Actions` to update the local store.
 
-#### Creating the `ApiService` Method
-`services/api.service.ts`
-```typescript
-addUser(action: user.AddUserAction): Observable<number> {
-    this.startLoading(action.type);
-    return this.http.post(`${this.API_PATH}/users`, action.payload)
-      .map(res => res.json().data.id)
-      .catch(e => this.handleError(e))
-      .finally(() => this.endLoading(action.type))
-}
-```
 `effects/user.ts`
 ```typescript
 import {Injectable} from "@angular/core";
@@ -199,6 +188,20 @@ export class UserEffects {
     })
 }
 ```
+## ApiService
+The ApiService class is a class that handles calling the built in Angular's built in http class, returning data, and prompting the user that we are loading.
+#### Creating the `ApiService` Method
+`services/api.service.ts`
+```typescript
+addUser(action: user.AddUserAction): Observable<number> {
+    this.startLoading(action.type);
+    return this.http.post(`${this.API_PATH}/users`, action.payload)
+      .map(res => res.json().data.id)
+      .catch(e => this.handleError(e))
+      .finally(() => this.endLoading(action.type))
+}
+```
+
 ### The `Reducer`
 `store/reduces/user.ts`
 ```typescript
